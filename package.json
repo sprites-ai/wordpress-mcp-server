@@ -1,0 +1,31 @@
+{
+  "name": "wordpress-mcp-server",
+  "version": "1.1.0",
+  "private": true,
+  "description": "WordPress for AI agents: researched posts, page edits and SEO fields as drafts you approve.",
+  "homepage": "https://www.sprites.ai/mcp/wordpress",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sprites-ai/wordpress-mcp-server.git"
+  },
+  "license": "MIT",
+  "author": "Sprites (https://www.sprites.ai)",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "sprites"
+  ],
+  "bin": {
+    "wordpress-mcp-server": "bin/server.js"
+  },
+  "files": [
+    "bin"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "mcp-remote": "0.16.7"
+  }
+}

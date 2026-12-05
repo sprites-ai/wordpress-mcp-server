@@ -3,7 +3,7 @@
   "name": "ai.sprites/wordpress",
   "title": "WordPress by Sprites",
   "description": "WordPress for AI agents: researched posts, page edits and SEO fields as drafts you approve.",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "websiteUrl": "https://www.sprites.ai/mcp/wordpress",
   "repository": {
     "url": "https://github.com/sprites-ai/wordpress-mcp-server",
@@ -22,6 +22,17 @@
     {
       "type": "streamable-http",
       "url": "https://mcp.sprites.ai/mcp"
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/sprites-ai/wordpress-mcp-server/releases/download/v1.1.0/wordpress-mcp-server-1.1.0.mcpb",
+      "version": "1.1.0",
+      "fileSha256": "2a2020abc3951c069a561277cf2249a3f4129aa401305b9ccb4d7c31023d04b8",
+      "transport": {
+        "type": "stdio"
+      }
     }
   ]
 }

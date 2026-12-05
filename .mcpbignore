@@ -1,0 +1,14 @@
+/.git/
+/.github/
+/configs/
+/examples/
+/dist/
+*.mcpb
+/server.json
+/repo-meta.json
+/CONTRIBUTING.md
+/SECURITY.md
+/CHANGELOG.md
+/.mcpbignore
+/.gitignore
+/package-lock.json
