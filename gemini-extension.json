@@ -1,0 +1,11 @@
+{
+  "name": "wordpress-mcp-server",
+  "version": "1.1.0",
+  "description": "WordPress for AI agents: researched posts, page edits and SEO fields as drafts you approve.",
+  "mcpServers": {
+    "sprites": {
+      "httpUrl": "https://mcp.sprites.ai/mcp",
+      "timeout": 600000
+    }
+  }
+}

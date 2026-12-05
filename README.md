@@ -71,6 +71,15 @@ As a client config (Claude Desktop `claude_desktop_config.json`, Cursor `mcp.jso
 
 ## Setup by client
 
+### Gemini CLI extension
+
+```bash
+gemini extensions install https://github.com/sprites-ai/wordpress-mcp-server
+```
+
+Installs the hosted server from this repository's `gemini-extension.json`. Run `/mcp auth sprites` inside Gemini CLI to sign in.
+
+
 ### Claude (claude.ai and Claude Desktop)
 
 Works on Free (one custom connector), Pro, Max, Team and Enterprise.
